@@ -1,1 +1,1 @@
-Welcome to the ezbookkeeping wiki!
+ezBookkeeping Documents: [https://ezbookkeeping.mayswind.net/](https://ezbookkeeping.mayswind.net/)
